@@ -1,0 +1,89 @@
+Index,event_id,PM_name,q6_recovery_steps,Email-based recovery,SMS or phone verification,Recovery codes,Cloud synchronization,Biometric verification,Provider-assisted recovery,Assistance by others
+2,2,NordPass,I found that I wrote the master password on a note in my computer after searching for it,0,0,0,0,0,0,0
+4,4,Google PM,Forgot password and requested password reset and an email was sent with a link,1,0,0,0,0,0,0
+6,6,Google PM,I enabled the cloud sync,0,0,0,1,0,0,0
+14,14,LastPass,Requested a recovery via email and it sent me a recovery link,1,0,0,0,0,0,0
+32,32,LastPass,I First i get message like that Use a one-time password (if you have one) after verifying yourselfTry another browser or device them i get code from 6 digits and follow instruction and chaned my Vault Password,0,0,1,0,0,0,0
+36,36,Bitwarden,"I forgot my master password and was locked out. After trying a few options, I remembered it and regained access. Then I enabled biometric unlock to avoid this in the future",0,0,0,0,1,0,0
+40,40,Google PM,"Sent an email and went through various recovery steps, also had to use phone number",1,1,0,0,0,0,0
+42,42,KeePass,i found the the sheet of paper where i previiously wrote down the master password,0,0,0,0,0,0,0
+44,44,Google PM,"Asked to reset main password, wait for the recovery code, manually sync with phone, used passkeys, get email to change password, regain access",1,0,1,0,0,0,0
+51,51,Google PM,I choose forgot password and an email was sent to my recovery email with a verification code,1,0,0,0,0,0,0
+54,54,Google PM,reset the password with sent an e-mail request reset password,1,0,0,0,0,0,0
+62,62,Bitwarden,"Busqué mi contraseña de recuperación, fui al sitio web del administrador, ingresé mi correo electrónico asociado y la opción ""recuperar contraseña"", seleccioné la opción ""restablecer con frase de recuperación"", luego la ingresé, se validó y creé una nueva.",1,0,1,0,0,0,0
+65,65,Samsung Pass,Email reset. Email process wasn't happening. Discovered linked to seperate account.,1,0,0,0,0,0,0
+79,79,Bitwarden,I used my master password hint to help me remember the password.,0,0,0,0,0,0,0
+83,83,Google PM,Email reset,1,0,0,0,0,0,0
+92,92,1Password,"I re installed the extension, then had to submit a 'forgotten password' I did not receive the email so had to contact support",0,0,0,0,0,1,0
+103,103,1Password,used a recovery code,0,0,1,0,0,0,0
+105,105a,Google PM,"For Chrome Password Manager, I needed to verify my Google account, but I didn't remember its password, so I reset it using my phone number, then synced the account to access passwords. For Bitwarden, I used a 2FA recovery code that I saved somewhere else (note) while setting up the vault.",0,1,0,1,0,0,0
+105,105b,Bitwarden,"For Chrome Password Manager, I needed to verify my Google account, but I didn't remember its password, so I reset it using my phone number, then synced the account to access passwords. For Bitwarden, I used a 2FA recovery code that I saved somewhere else (note) while setting up the vault.",0,0,1,0,0,0,0
+106,106,LastPass,e-mail recovery,1,0,0,0,0,0,0
+108,108,KeePassXC,Had to find my recovery code stored in a file on my external hard drive,0,0,1,0,0,0,0
+109,109,Apple Passwords,sent an email with recovery link,1,0,0,0,0,0,0
+110,110,Apple Passwords,I was able to recover the device.,0,0,0,1,0,0,0
+112,112,Firefox PM,"Clicked on forgot password and was sent an email to change it, I had to also verify my identity using my phone number.",1,1,0,0,0,0,0
+115,115,Proton Pass,used recovery code,0,0,1,0,0,0,0
+117,117a,KeePassXC,"Remembered password/used other logged in device, used backup email",0,0,0,0,0,0,0
+117,117b,Google PM,"Remembered password/used other logged in device, used backup email",1,0,0,1,0,0,0
+118,118,Kaspersky PM,Logging into my account and then accessing the saved passwords within this account,0,0,0,1,0,0,0
+144,144,Google PM,Sent an email for reset password.,1,0,0,0,0,0,0
+147,147a,LastPass,"tried to reset password, ultimately received email from company that the system was down/used forgot password feature for my icloud",0,0,0,0,0,0,0
+147,147b,Apple Passwords,"tried to reset password, ultimately received email from company that the system was down/used forgot password feature for my icloud",1,0,0,0,0,0,0
+148,148,Brave PM,I needed to remember my recovery email,1,0,0,0,0,0,0
+155,155,Google PM,I used recovery email to get access to that account,1,0,0,0,0,0,0
+158,158,LastPass,I contacted our admin to reset,0,0,0,0,0,0,1
+161,161,Kaspersky PM,Using another password for the vault,0,0,0,0,0,0,0
+162,162a,Microsoft Edge PM,"Use recovery email to reset passwords , Use mobile number recovery",1,0,0,0,0,0,0
+162,162b,Google PM,"Use recovery email to reset passwords , Use mobile number recovery",0,1,0,0,0,0,0
+163,163,Apple Passwords,"Got an email to recover password, entered that otp then successful, again did biometric(face id) login and by changing the old password to new, i recovered it",1,0,0,0,1,0,0
+165,165a,Google PM,"Google password manager; Used google account recovery, click forgot password, verified via SMS code sent to trusted phone number then reset the password. iCloud keychain; Used Apple ID email, chose 'get a verification code' sent to iphone, entered the code, then reset Apple ID password. Re-enable iCloud keychain in settings and authenticated with new password and device passcode.",0,1,0,0,0,0,0
+165,165b,Apple Passwords,"Google password manager; Used google account recovery, click forgot password, verified via SMS code sent to trusted phone number then reset the password. iCloud keychain; Used Apple ID email, chose 'get a verification code' sent to iphone, entered the code, then reset Apple ID password. Re-enable iCloud keychain in settings and authenticated with new password and device passcode.",1,0,0,0,0,0,0
+167,167,Google PM,I answered security questions and had to verify with my phone through text.,0,1,0,0,0,0,0
+170,170,Bitwarden,Recovered Google Authenticator using an Android emulator on my laptop to access the 2FA code,0,0,1,0,0,0,0
+174,174,Firefox PM,"click forget password, enter email and go to email to click the reset password link, enter a new password",1,0,0,0,0,0,0
+176,176a,Google PM,"Used email verification and phone number (SMS) to reset access. Verified identity through Google/Apple account, then logged back in and restored saved passwords using cloud sync and biometric authentication (Face ID)",1,1,0,0,1,0,0
+176,176b,Apple Passwords,"Used email verification and phone number (SMS) to reset access. Verified identity through Google/Apple account, then logged back in and restored saved passwords using cloud sync and biometric authentication (Face ID)",1,1,0,0,0,0,0
+184,184,1Password,"admin of org reset my secret key, which he regenerated and sent me securely, i used it to create new password",0,0,0,0,0,0,1
+193,193,Google PM,verification and adding my number,0,1,0,0,0,0,0
+194,194,Bitwarden,Log in with passkey,0,0,0,0,0,0,0
+195,195,Google PM,requested a code through a SMS message then reset the password,0,1,0,0,0,0,0
+198,198,Google PM,"After opening Google Chrome on my phone, choosing the three dots or menu, tapping ""settings"", and then selecting ""Google Password Manager"", I was able to recover my password. All of my passwords were there; all I had to do was click on the one I wanted to get back to sign in with my fingerprint or phone password, and the password appeared right away.",0,0,0,1,1,0,0
+201,201,Google PM,"I had to restart my laptop and then i used a recovery code, after that it started working",0,0,1,0,0,0,0
+209,209,Samsung Pass,"Multiple attempts to input password, tried reset via biometrics, ended up deleting and starting all over again",0,0,0,0,1,0,0
+210,210,Apple Passwords,1 -> Log in in anither device 2-> I could recover the passwords acount via face-id (Apple).,0,0,0,1,1,0,0
+219,219,Google PM,Recovery done using google account recovery,0,0,0,0,0,0,0
+222,222,1Password,"Since I lost the physical note with my master password, I had to contact our company's team administrator. I requested an account recovery. The admin initiated the recovery process from their console, which sent an authorized link to my work email. I followed the link to authenticate and created a new master password.",1,0,0,0,0,0,1
+223,223,Google PM,"I clicked the ""forgot password"" option on the login screen. The system sent a verification code to my phone via SMS. After entering the code, I also had to click a confirmation link sent to my recovery email. Once both were verified, I was able to set a new password and regain access.",1,1,0,0,0,0,0
+226,226,Google PM,Reset password via email verification then logged in and synced data,1,0,0,0,0,0,0
+228,228,LastPass,i send an email to the support with my full details then the account has been recoverd,0,0,0,0,0,1,0
+231,231,Google PM,Password reset with biometric authentication,0,0,0,0,1,0,0
+232,232,Samsung Pass,Had to sign into Samsung member account and request to reset my password. They texted the code and I followed the link.,0,1,0,0,0,0,0
+236,236,1Password,Got family administrator to send me an e-mail reset for the password for my account,1,0,0,0,0,0,1
+237,237,Google PM,I had a code sent to an email I could access and had to wait 48 hours for the reset password link,1,0,0,0,0,0,0
+245,245,Google PM,Used an email recovery and waited for the recovery code to be sent to the email recovery and later reset the password,1,0,0,0,0,0,0
+249,249,Google PM,"I had to use recovery email, but it was linked to the number I lost. I first had to do a simswap to regain my number, have access to my recovery email and I managed to regain access",1,0,0,0,0,0,0
+253,253,Apple Passwords,I took my device to an Apple store to bypass the password,0,0,0,0,0,1,0
+259,259,Google PM,Sent an email for reseting,1,0,0,0,0,0,0
+262,262,1Password,Emergency kit,0,0,1,0,0,0,0
+264,264,1Password,I contacted our administrator who was able to reset my password and login for me.,0,0,0,0,0,0,1
+265,265,Microsoft Edge PM,"Transfer the storage to another device, then using the master password to recover access to the volume",0,0,0,1,0,0,0
+266,266,Google PM,I picked the forgot password and they sent an email and a recovery code,1,0,1,0,0,0,0
+271,271,Google PM,"Google gave me these options, OTP code sent to my phone number, Recovery email link/code, Google prompt on a device I logged into, I answered security questions",1,1,0,1,0,0,0
+273,273,Google PM,"I clicked on ""Forgot Password"" / then I entered my correct phone number / then I received a short code in a message on my phone / I added it in the designated field / then I changed my password and opened my account",0,1,0,0,0,0,0
+275,275,Google PM,استخدمتُ خيار استعادة الحساب عن طريق استلام رمز التحقق عبر بريدي الإلكتروني ورقم هاتفي المسجلين لاستعادة الحساب. بعد إدخال الرموز، نجحتُ في إعادة تعيين كلمة المرور الخاصة بي واستعدتُ الوصول إلى خزنتي.,1,1,0,0,0,0,0
+284,284,Google PM,"En ambos casos, utilicé mi correo electrónico de recuperación para recibir un enlace de restablecimiento. Abrí el enlace, verifiqué mi identidad con un código enviado a mi teléfono y luego configuré una nueva contraseña maestra para recuperar el acceso a mi bóveda.",1,1,0,0,0,0,0
+285,285,Google PM,requested a password reset via the recovery email and received a verification code confirmed my identity on my mobile devise and created a new master password,1,0,0,0,0,0,0
+286,286,Google PM,"Hablé con una persona (creo, no se si fue AI) y me ayudo con lo que hacer, especialmente con verificar el numero correcto que aparecía en mi movil, luego verificar todo en mi PC",0,1,0,0,0,1,0
+295,295,LastPass,I had to contact the admin of my company account and get it reset through them. It was a pretty simple process on my end.,0,0,0,0,0,0,1
+300,300,LastPass,I was issued an email but never received it so I had to have a text sent to my phone. I got the code and entered it. It let me in afterwards.,0,1,0,0,0,0,0
+304,304,Google PM,"I believe I had to e-mail google my ID, or I may have just needed to wait for manual verification.",0,0,0,0,0,1,0
+305,305,Apple Passwords,I contacted apple to help me,0,0,0,0,0,1,0
+308,308,Apple Passwords,"Itbwas said that I needed to log in manually, then I just restarted my phone and made sure that all devices were well connected. After the manual log in, for the the next attempt I could use the password manager.",0,0,0,1,0,0,0
+322,322,Google PM,i recover my master password by many steps changing my phone number and verify my self to the application,0,1,0,0,0,0,0
+325,325,Google PM,"By chance, I found that I had written the password on my phone notes, I was about to loss my data permanently but it was great that i had also saved this note on my phone",0,0,0,0,0,0,0
+326,326,1Password,"I forgot my master password initially, I used the password manager's recovery option and verified my identity through my registered email and phone number. After completing the verification and resetting the master password, I regained access to my vault. the whole process took about 10-15 min.",1,1,0,0,0,0,0
+328,328,Apple Passwords,"There was an investigation step related to a backup email I had, so I used it to access the passwords, then I recovered them and enhanced their security.",1,0,0,0,0,0,0
+329,329,Google PM,I reset my password and verified my photo.,0,0,0,0,0,1,0
+330,330,Google PM,"I regained access to my Google Chrome Password Manager by using my Google account recovery options. Since it is linked to my Google account on my Realme device, I used my recovery email to reset my Google password. The process took about 10 minutes to receive the verification code and set up a new secure password, which then synced and restored access to all my saved credentials in the browser vault",1,0,0,0,0,0,0
+335,335,Google PM,Got forgot password support by verifying my phone number and got a chance to create a new password within the same day,0,1,0,0,0,0,0

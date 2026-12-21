@@ -1,0 +1,490 @@
+Index,pm_reported,PM_name,EM,SMS,SecQ,Bio,RC,PKey,Assist,RB,Other,Other_code,NoMethods
+1,1Password,1Password,0,0,1,1,1,0,0,1,,,0
+2,Google password manager,Google PM,1,1,0,0,1,1,0,0,,,0
+2,NordPass,NordPass,1,1,1,0,1,1,0,0,,,0
+3,Bitwarden,Bitwarden,1,0,0,1,0,0,0,0,,,0
+4,Google Password Manager,Google PM,1,0,0,0,1,1,0,0,,,0
+5,MIcrosoft Edge Password Manager,Microsoft Edge PM,1,0,1,0,0,0,0,0,,,0
+5,iPad Password Manager,Apple Passwords,1,0,1,0,0,0,0,0,,,0
+6,Google Password Manager,Google PM,1,1,1,0,1,1,0,0,,,0
+7,Bitwarden,Bitwarden,1,0,1,0,0,0,0,0,,,0
+8,1password,1Password,0,0,0,0,1,0,1,0,,,0
+8,chrome,Google PM,1,1,0,0,1,0,1,0,,,0
+8,icloud keychain,Apple Passwords,1,1,0,0,1,1,1,0,,,0
+9,Google Password Manager,Google PM,1,0,1,1,1,1,0,0,,,0
+10,Microsoft Password Manager,Microsoft Edge PM,1,0,1,1,0,1,0,0,,,0
+10,1Password,1Password,1,1,1,1,1,1,1,0,,,0
+11,1password,1Password,1,1,1,0,1,0,0,0,,,0
+12,Google password manager,Google PM,1,1,1,0,1,0,0,0,,,0
+12,iCloud Keychain,Apple Passwords,1,0,0,1,0,0,0,0,,,0
+13,google password manger,Google PM,1,1,0,1,0,0,0,0,,,0
+13,samsung pass,Samsung Pass,0,0,0,1,0,0,0,0,,,0
+14,Google Password Manager,Google PM,1,1,1,0,1,1,0,0,,,0
+14,LastPass,LastPass,1,0,0,0,1,0,0,1,,,0
+15,google,Google PM,1,1,0,0,0,0,0,0,,,0
+16,google,Google PM,1,0,0,1,0,0,0,0,,,0
+17,KeePass,KeePass,0,0,0,0,0,0,0,0,,,1
+18,Google Password Manager,Google PM,1,1,0,1,1,1,0,0,,,0
+18,Firefox Password Manager,Firefox PM,1,1,0,0,1,0,0,0,,,0
+18,Bitwarden,Bitwarden,1,1,0,1,1,1,0,1,,,0
+19,1Password,1Password,1,1,0,0,0,1,0,0,,,0
+19,icloud keychain,Apple Passwords,1,0,1,1,0,0,0,0,,,0
+20,Mac,Apple Passwords,1,1,0,1,0,0,0,0,,,0
+21,Nordpass,NordPass,1,1,0,1,1,0,0,0,,,0
+22,Google Password Manager,Google PM,1,0,1,0,0,1,0,0,,,0
+22,Apple Password Manager,Apple Passwords,0,1,0,1,0,0,0,0,,,0
+23,LastPass,LastPass,1,1,0,1,1,0,1,0,Hints,Hint,0
+24,Google password Manager,Google PM,1,1,0,1,1,1,0,0,,,0
+25,google password manager,Google PM,1,1,1,1,1,0,0,0,,,0
+26,google chrome,Google PM,1,0,1,1,1,1,0,0,,,0
+27,Google Password Manager,Google PM,1,0,1,1,0,0,0,0,,,0
+28,LastPass,LastPass,1,1,0,1,0,0,0,0,,,0
+29,Opera,Opera PM,1,0,1,0,1,1,1,0,,,0
+29,iCloud Keychain,Apple Passwords,0,0,0,1,1,1,1,0,,,0
+30,1Password,1Password,0,0,0,1,0,0,0,0,,,0
+31,Biwarden,Bitwarden,1,0,1,0,1,0,0,0,,,0
+32,Chrome Password Manager,Google PM,0,0,0,0,1,0,0,0,,,0
+32,LastPass,LastPass,1,0,0,0,0,1,0,0,,,0
+33,lastpass,LastPass,1,0,1,0,0,0,0,0,,,0
+34,chrome,Google PM,0,0,1,0,0,0,0,0,,,0
+35,Google Password,Google PM,1,0,0,1,0,1,0,0,,,0
+35,Samsung Pass,Samsung Pass,1,0,0,1,0,0,0,0,,,0
+36,Bitwarden,Bitwarden,0,0,0,1,1,0,0,0,,,0
+37,Google Password Manager,Google PM,1,1,0,1,0,1,0,0,,,0
+37,iCloud Keychain,Apple Passwords,1,0,0,1,0,1,0,0,,,0
+38,Google Password Manager,Google PM,1,1,1,1,0,1,1,0,,,0
+39,google password manager,Google PM,1,0,1,1,0,1,0,0,,,0
+40,Google,Google PM,1,1,1,1,1,1,0,0,,,0
+41,keeper,Keeper,1,0,1,1,1,0,1,0,,,0
+41,chrome,Google PM,1,1,1,1,0,0,0,0,,,0
+42,keepass,KeePass,0,0,0,0,0,0,0,0,,,1
+43,Google Chrome password manager,Google PM,1,1,0,1,0,1,0,0,,,0
+43,1Password,1Password,1,0,0,1,0,1,0,1,,,0
+44,Google Password Manager,Google PM,1,1,0,0,1,1,0,0,,,0
+45,Google password manager,Google PM,1,1,1,1,1,1,0,0,,,0
+46,Google Password Manager,Google PM,1,1,1,0,1,1,1,0,,,0
+46,iCloud Keychain,Apple Passwords,1,1,0,1,1,1,1,0,,,0
+47,Chrome,Google PM,1,1,1,0,1,0,0,0,,,0
+48,Zoho,Zoho Vault,0,1,1,1,0,0,0,0,,,0
+49,Google Password Manager,Google PM,1,1,1,0,0,0,0,0,,,0
+49,1Password,1Password,0,0,0,0,0,1,1,0,,,0
+50,Google Pwssword Maneger,Google PM,1,1,1,1,1,1,1,0,,,0
+51,googe password manager,Google PM,1,0,1,0,1,1,0,0,,,0
+52,Samsung Auto-save,Samsung Pass,1,1,1,1,1,0,0,0,,,0
+53,Google Chrome,Google PM,1,1,1,1,1,1,0,1,,,0
+54,Google Password Manager,Google PM,1,1,1,1,1,1,0,1,,,0
+55,Samsung Pass,Samsung Pass,1,1,0,1,1,0,0,0,,,0
+56,Google Password Manager,Google PM,1,0,0,0,0,0,1,0,,,0
+57,Google chrome,Google PM,1,0,0,0,1,0,0,0,,,0
+57,Password key iOS,Apple Passwords,0,0,0,1,0,1,0,0,,,0
+58,Brave Password Manager,Brave PM,1,0,0,0,0,0,0,0,,,0
+59,microsoft edge,Microsoft Edge PM,1,1,1,0,1,1,0,0,,,0
+59,google chrome,Google PM,1,1,1,0,1,1,0,0,,,0
+59,icloudkey chains,Apple Passwords,1,1,1,0,1,1,0,0,,,0
+60,Keychain (Apple),Apple Passwords,0,0,0,1,0,1,0,0,,,0
+60,Google,Google PM,0,0,0,0,0,0,0,0,,,1
+61,Firefox,Firefox PM,1,0,1,0,1,1,0,0,,,0
+61,LastPass,LastPass,1,1,1,0,1,0,0,0,,,0
+61,iCloud Keychain,Apple Passwords,1,1,0,1,0,0,0,0,,,0
+62,Google Chrome,Google PM,1,1,0,0,0,1,0,0,,,0
+62,Bitwarden,Bitwarden,0,0,0,0,1,0,1,0,,,0
+63,Firefox Passwort Manager,Firefox PM,1,0,0,1,1,0,0,0,,,0
+64,Bitwarden,Bitwarden,0,0,0,1,0,1,0,0,,,0
+65,Samsung pass,Samsung Pass,1,0,0,0,0,0,0,0,,,0
+66,Keeper,Keeper,1,1,0,0,0,0,1,1,,,0
+67,firefox,Firefox PM,1,1,0,0,0,0,0,0,,,0
+67,samsung pass,Samsung Pass,0,1,0,1,0,0,0,0,,,0
+67,google,Google PM,1,1,0,1,0,0,0,0,,,0
+68,Google,Google PM,0,0,1,1,1,1,0,0,,,0
+69,1Password,1Password,0,0,0,0,1,0,1,0,,,0
+70,iCloud KeyChain,Apple Passwords,1,0,0,1,0,0,0,0,,,0
+71,Apple Passwords,Apple Passwords,1,0,0,1,0,0,0,0,,,0
+72,Google Password manager,Google PM,1,1,0,1,1,1,0,0,,,0
+72,Bitwarden,Bitwarden,0,0,0,1,1,0,1,0,,,0
+72,iCloud Keychain,Apple Passwords,1,1,0,1,1,1,1,0,,,0
+73,GOOGLE,Google PM,1,0,1,1,0,1,0,0,,,0
+74,Nordpass,NordPass,1,1,1,0,0,0,0,0,,,0
+75,iCloud Keychain,Apple Passwords,0,0,0,1,0,1,0,0,,,0
+75,Google Password Manager,Google PM,0,1,1,0,1,0,0,0,,,0
+76,iCloud Keychain,Apple Passwords,1,1,0,1,0,0,1,1,,,0
+77,Ipassward,1Password,1,1,1,0,0,0,0,0,,,0
+78,Apple,Apple Passwords,1,1,1,1,0,0,0,0,,,0
+79,Bitwarden,Bitwarden,0,0,1,0,1,0,1,0,,,0
+80,1Password,1Password,1,1,1,1,1,1,0,0,,,0
+81,Google Chrome,Google PM,1,1,1,1,1,1,0,0,,,0
+82,Lastpass,LastPass,1,1,1,0,0,0,0,0,,,0
+83,Google,Google PM,1,0,1,0,1,0,0,0,,,0
+83,ICloud,Apple Passwords,1,1,0,1,1,0,0,0,,,0
+84,Google Password Manager,Google PM,1,0,0,0,1,0,0,0,,,0
+85,Google chrome,Google PM,1,0,1,1,1,0,0,0,,,0
+85,Bitwarden,Bitwarden,1,0,0,1,1,1,0,0,,,0
+86,Google Password Manager,Google PM,1,0,0,1,0,1,0,0,,,0
+86,iCloud Keychain,Apple Passwords,1,0,0,1,1,1,1,0,,,0
+87,G,Google PM,1,0,0,1,0,0,0,0,,,0
+87,i,Apple Passwords,1,0,0,1,0,0,0,0,,,0
+88,Samsung Pass,Samsung Pass,1,1,0,1,1,1,0,0,,,0
+89,google,Google PM,1,1,1,1,1,1,0,0,,,0
+90,1password,1Password,1,0,0,0,0,0,1,0,,,0
+90,iCloud Keychain,Apple Passwords,1,0,1,1,0,0,0,0,,,0
+91,Google Passwords,Google PM,1,0,0,1,1,0,0,0,,,0
+91,Icloud Keychain - iOS Passwords,Apple Passwords,0,1,1,1,1,1,0,0,,,0
+92,1Password,1Password,1,0,1,1,1,0,0,0,,,0
+92,iCloud Keychain,Apple Passwords,1,0,1,1,1,1,0,0,,,0
+93,Firefox,Firefox PM,1,0,0,0,1,1,0,0,,,0
+93,Vaultwarden(effectively the same as Bitwarden),Bitwarden,0,0,0,0,0,0,1,0,,,0
+94,Google Chrome Password Manager,Google PM,1,0,0,0,1,1,0,0,,,0
+94,Bitwarden,Bitwarden,1,0,0,0,0,0,1,0,,,0
+94,iCloud Keychain,Apple Passwords,1,0,0,1,0,0,1,0,,,0
+95,Google,Google PM,1,1,0,1,0,1,0,0,,,0
+95,Nordpass,NordPass,1,0,0,0,1,0,0,0,,,0
+96,Google,Google PM,1,0,1,0,0,0,0,0,,,0
+96,iCloud,Apple Passwords,1,1,0,0,0,0,0,0,,,0
+96,LastPass,LastPass,1,1,0,0,0,0,0,0,,,0
+97,1Password,1Password,1,0,0,0,1,1,0,0,,,0
+98,Bitwarden,Bitwarden,1,0,1,1,1,1,0,0,,,0
+99,Proton Pass,Proton Pass,1,1,0,0,1,0,0,1,,,0
+100,Bitwarden,Bitwarden,1,1,0,0,0,0,0,0,,,0
+101,NordPass,NordPass,1,1,0,1,1,0,0,0,Master Password,NoIdentifiableMethod,1
+102,NordPass,NordPass,1,0,0,1,1,0,0,0,,,0
+103,1Password,1Password,0,0,1,0,1,1,0,0,,,0
+104,LastPass,LastPass,1,0,1,0,1,0,0,0,,,0
+105,Chrome Password Manager,Google PM,1,1,0,1,0,0,0,0,,,0
+105,Bitwarden,Bitwarden,0,0,0,1,1,0,0,0,,,0
+105,Samsung Pass,Samsung Pass,0,0,0,1,1,0,0,0,,,0
+106,lastpass,LastPass,1,0,1,1,0,1,0,0,,,0
+107,Bitwarden,Bitwarden,0,0,0,0,1,0,1,0,,,0
+107,Google Password Manager,Google PM,1,0,0,0,1,0,0,0,Recover google account,PA,0
+107,LastPass,LastPass,0,0,0,0,0,0,0,0,"SSO based access, so the admin of my business SSO would be able to help me regain access",Assist,0
+108,KeePassXC,KeePassXC,0,0,0,0,1,0,0,1,,,0
+109,google,Google PM,1,1,1,0,0,0,0,0,,,0
+110,Google PassWord Manager,Google PM,1,1,1,0,1,1,1,0,,,0
+110,iCloud Keychain,Apple Passwords,0,0,0,0,0,1,0,0,,,0
+110,1Password,1Password,1,0,0,0,1,1,1,0,,,0
+111,Google,Google PM,1,1,0,0,1,0,0,0,,,0
+111,1Password,1Password,0,0,0,0,1,0,0,0,,,0
+112,Firefox Password Manager,Firefox PM,1,0,0,0,0,0,0,0,,,0
+112,Bitwarden,Bitwarden,0,0,0,0,1,0,0,0,"Emergency access, must be setup previous to loss of access",EA,0
+112,Mac OS Password Manager,Apple Passwords,0,0,0,1,0,0,0,0,,,0
+113,Google Password Manager,Google PM,1,0,1,0,0,0,0,0,,,0
+113,Proton Pass,Proton Pass,1,0,1,0,0,0,0,0,,,0
+114,LastPass,LastPass,1,1,0,1,0,0,0,0,,,0
+115,Google Chrome,Google PM,1,1,1,0,1,1,0,1,,,0
+115,Proton Pass,Proton Pass,1,0,1,0,1,1,0,1,,,0
+116,Proton pass,Proton Pass,1,0,0,1,1,0,0,0,,,0
+117,Google,Google PM,1,1,1,1,0,1,0,0,,,0
+117,KeePassXC,KeePassXC,0,0,0,0,0,0,0,0,,,1
+118,Kaspersky,Kaspersky PM,1,0,1,0,1,1,1,0,,,0
+119,iCloud Keychain,Apple Passwords,1,0,0,1,0,0,0,0,,,0
+119,Google Chrome,Google PM,1,1,0,0,1,1,0,0,,,0
+119,1Password,1Password,1,0,1,0,1,1,1,0,,,0
+120,Keeper,Keeper,1,0,0,0,0,1,0,0,,,0
+120,iCloud Keychain,Apple Passwords,0,0,1,1,0,0,0,0,,,0
+121,Bitwarden,Bitwarden,1,0,1,1,1,1,0,0,,,0
+122,Chrome password manager,Google PM,1,1,1,0,1,1,0,0,,,0
+122,IOS Password manager,Apple Passwords,1,1,1,1,0,1,0,0,,,0
+123,Google Password Manager,Google PM,1,0,0,1,0,0,0,0,,,0
+123,iCloud Keychain,Apple Passwords,1,1,0,1,0,0,0,0,,,0
+124,Google/Chrome password manager,Google PM,1,0,0,1,0,0,1,0,,,0
+125,Google Password Manager,Google PM,1,0,1,0,1,0,0,0,,,0
+126,Google Chrome,Google PM,1,1,0,0,1,1,0,0,,,0
+126,iPhone,Apple Passwords,0,1,0,1,0,1,0,0,,,0
+127,Brave Browser,Brave PM,1,1,0,0,1,0,1,0,,,0
+127,iCloud Keychain,Apple Passwords,1,1,0,1,1,1,1,0,,,0
+128,Microsoft Edge Password Manager,Microsoft Edge PM,1,1,0,1,0,1,0,0,,,0
+128,Apple iOS Password Manager,Apple Passwords,1,1,0,1,0,1,0,0,,,0
+129,Passwords,Apple Passwords,0,0,0,1,0,1,0,0,,,0
+130,google,Google PM,1,1,1,1,0,0,0,0,,,0
+131,Firefox,Firefox PM,1,0,1,1,1,1,0,0,,,0
+131,Samsung Pass,Samsung Pass,1,1,1,1,0,1,1,1,,,0
+132,Google Password Manager,Google PM,1,1,0,0,1,0,0,0,,,0
+133,google password manager,Google PM,1,1,1,0,0,1,0,0,,,0
+133,iCloud keychain,Apple Passwords,1,0,0,1,1,1,0,0,,,0
+134,Bitwarden,Bitwarden,0,0,0,0,0,0,0,0,,,1
+135,Icloud keychain,Apple Passwords,1,1,1,0,0,0,0,0,,,0
+135,google password,Google PM,1,1,0,0,0,0,0,0,,,0
+136,iPhone,Apple Passwords,0,0,0,1,0,1,0,0,,,0
+136,Chrome,Google PM,1,1,1,1,0,0,0,0,,,0
+137,Google password manager,Google PM,1,1,0,0,1,0,0,0,,,0
+137,iCloud Keychain,Apple Passwords,1,1,0,0,1,0,0,0,,,0
+138,microsoft edge,Microsoft Edge PM,1,1,1,1,1,1,1,1,,,0
+138,google chrome,Google PM,1,1,1,1,1,1,1,1,,,0
+138,icloud,Apple Passwords,1,1,0,1,1,1,0,0,,,0
+139,1Password,1Password,0,0,0,0,1,0,0,0,"""Emergency Kit""",EK,0
+140,Google password,Google PM,1,1,1,1,1,1,0,0,,,0
+141,Lastpass,LastPass,1,0,1,0,1,1,1,0,,,0
+142,Google,Google PM,1,0,1,1,0,0,0,0,,,0
+143,ICloud Keychain,Apple Passwords,1,0,0,1,1,1,0,0,,,0
+144,Google chrome,Google PM,1,0,1,1,0,1,0,0,,,0
+145,Google password manager,Google PM,0,0,0,1,1,1,0,0,,,0
+146,Samsung pass,Samsung Pass,1,1,1,1,0,0,0,0,,,0
+146,Google password manager,Google PM,1,1,1,0,0,0,0,0,,,0
+147,Icloud keychain,Apple Passwords,1,1,1,1,0,0,0,0,,,0
+147,last pass,LastPass,1,1,1,0,0,0,0,0,,,0
+148,Brave,Brave PM,1,0,1,0,1,0,0,0,,,0
+149,icloud key chain,Apple Passwords,1,1,1,1,1,0,1,0,,,0
+150,google password,Google PM,1,0,1,1,1,1,1,0,,,0
+150,iphone,Apple Passwords,1,0,1,1,1,1,1,0,,,0
+151,google,Google PM,0,0,1,0,0,0,1,0,,,0
+152,Google Chrome,Google PM,1,0,1,0,1,0,0,0,,,0
+153,Google Password Manager,Google PM,1,1,1,0,1,0,0,0,,,0
+153,Firefox Password Manager,Firefox PM,1,1,1,0,1,0,0,0,,,0
+154,Proton Pass,Proton Pass,1,1,1,0,1,1,0,1,,,0
+155,Google Password Manager,Google PM,1,1,1,0,1,1,0,0,,,0
+156,Google,Google PM,1,1,1,0,0,0,0,0,,,0
+157,Google Password Manager,Google PM,0,0,0,0,0,0,0,0,Google Account Recovery Page.,PA,0
+158,Lastpass,LastPass,1,0,1,0,0,0,1,0,,,0
+158,Keychain,Apple Passwords,1,1,0,1,0,0,0,0,,,0
+158,Google Chrome,Google PM,1,1,1,0,1,0,0,0,,,0
+159,Bitwarden,Bitwarden,0,0,0,0,0,1,1,0,"Log In with a known device, if set up; Master password hint, if set up.",Dev;Hint,0
+160,Google Password Manager,Google PM,1,1,0,0,1,1,0,0,,,0
+161,Google Password Manager,Google PM,1,0,1,0,1,1,0,0,,,0
+162,Microsoft,Microsoft Edge PM,1,1,1,0,0,1,0,0,,,0
+163,Chrome,Google PM,1,1,1,0,1,0,0,0,,,0
+163,1Password,1Password,1,1,1,1,1,1,0,1,,,0
+163,Apple Keychain,Apple Passwords,1,1,1,1,1,1,0,0,,,0
+164,Google Password Manager,Google PM,1,0,0,1,1,0,1,1,,,0
+165,Google password manager,Google PM,1,1,0,1,0,0,0,0,,,0
+165,icloud keychain,Apple Passwords,1,1,0,1,0,0,0,0,,,0
+166,Google Password Manager,Google PM,1,1,1,0,1,1,0,0,,,0
+166,Microsoft Password Manager,Microsoft Edge PM,1,1,1,0,1,1,0,0,Microsoft Authenticator App,NoIdentifiableMethod,0
+166,iCloud Keychain,Apple Passwords,1,1,1,1,1,0,0,1,,,0
+167,Dashlane,Dashlane,1,1,1,0,0,0,0,0,,,0
+168,Google Chrome,Google PM,1,1,0,0,0,1,0,1,,,0
+169,Google Password Manager,Google PM,1,1,0,1,1,0,0,0,,,0
+169,Microsoft Password Manager,Microsoft Edge PM,1,1,0,1,0,0,0,0,,,0
+170,Bitwarden,Bitwarden,0,0,0,0,1,0,0,0,,,0
+170,KWallet,KWallet,0,0,0,0,0,0,0,0,,,1
+171,Google password manager,Google PM,0,0,0,0,0,0,0,0,,,1
+172,Google Chrome password manager,Google PM,1,0,0,0,1,1,0,0,,,0
+173,Google,Google PM,0,1,1,1,1,1,0,1,,,0
+174,FireFox,Firefox PM,1,0,0,0,0,0,0,0,,,0
+175,Microsoft Edge,Microsoft Edge PM,1,0,1,1,0,1,0,0,,,0
+175,Google Chrome,Google PM,1,0,1,1,0,1,0,0,,,0
+176,: Google Password Manager,Google PM,1,1,0,1,1,1,0,0,,,0
+177,Google Password Manager,Google PM,1,1,1,1,1,1,0,0,,,0
+177,Apple Passwords,Apple Passwords,1,1,1,1,1,1,0,0,,,0
+178,Google Password Manager,Google PM,1,0,1,1,1,1,0,0,,,0
+179,iCloud Keychain,Apple Passwords,0,1,1,1,1,0,0,0,,,0
+180,google chrome,Google PM,1,1,0,1,1,1,0,0,,,0
+181,NordPass,NordPass,1,0,0,1,1,0,0,0,,,0
+182,Google Chrome password manager,Google PM,1,1,1,1,1,1,0,0,,,0
+183,Google Password Manager,Google PM,1,0,0,1,1,1,0,1,,,0
+183,iCloud Keychain,Apple Passwords,0,1,0,1,1,1,0,0,,,0
+184,1password,1Password,1,1,1,0,1,0,1,0,,,0
+184,google password manager,Google PM,1,1,0,1,1,1,0,0,,,0
+184,icloud keychain,Apple Passwords,1,1,1,1,0,1,0,0,,,0
+185,ICloud,Apple Passwords,1,1,1,0,1,0,0,1,,,0
+185,Chrome,Google PM,1,1,1,1,1,1,0,1,,,0
+186,Samsung Pass,Samsung Pass,1,1,1,1,1,0,1,1,,,0
+186,DuckDuckGo PM,DuckDuckGo PM,1,0,0,0,0,1,0,0,,,0
+186,Opera GX PM,Opera PM,0,0,0,0,0,1,0,0,,,0
+186,Google Chrome PM,Google PM,1,1,1,0,1,1,1,0,,,0
+187,Chrome,Google PM,1,0,0,1,1,1,0,0,,,0
+187,Edge,Microsoft Edge PM,1,0,1,0,1,0,1,0,,,0
+187,NordPass,NordPass,1,0,1,0,1,1,1,0,,,0
+187,Samsung Pass,Samsung Pass,1,1,1,1,1,1,0,0,,,0
+187,Proton Pass,Proton Pass,1,0,1,0,1,0,0,0,,,0
+188,Google Chrome Password Manager,Google PM,1,0,0,1,0,0,0,0,,,0
+189,Google Chrome,Google PM,1,0,0,1,0,0,0,0,,,0
+189,Microsoft Edge,Microsoft Edge PM,1,0,0,1,0,0,0,0,,,0
+190,Google Password Manager,Google PM,1,1,1,1,1,0,0,0,,,0
+191,Google password manager,Google PM,1,1,1,0,1,1,0,0,,,0
+192,Google password manager,Google PM,1,0,0,0,0,0,0,0,,,0
+193,Google password manger,Google PM,1,1,0,1,1,1,0,0,,,0
+194,Bitwarden,Bitwarden,0,0,0,0,1,1,0,0,Log in with known device,Dev,0
+195,Google Chrome,Google PM,1,1,1,1,0,0,0,0,,,0
+196,Google Password Manager,Google PM,1,1,0,0,1,1,0,0,,,0
+197,Google Chrome password manager,Google PM,1,1,0,0,0,0,1,0,,,0
+198,Google Chrome,Google PM,1,1,1,0,1,1,0,1,,,0
+199,Google password manager,Google PM,1,1,1,0,0,0,0,0,,,0
+199,Dashlane,Dashlane,0,0,0,1,1,0,1,0,,,0
+200,Google Chrome,Google PM,1,1,0,0,0,0,0,0,,,0
+200,Samsung Pass,Samsung Pass,1,0,0,0,0,0,0,0,,,0
+201,Google chrome,Google PM,1,1,1,0,1,1,0,0,,,0
+202,Opera,Opera PM,1,0,0,0,0,0,0,0,,,0
+202,Chrome,Google PM,1,0,0,0,0,0,0,0,,,0
+202,Edge,Microsoft Edge PM,1,0,0,0,0,0,0,0,,,0
+202,iCloud,Apple Passwords,0,0,0,1,0,0,0,0,,,0
+203,google,Google PM,1,0,1,1,0,0,0,1,,,0
+204,Chrome password manager,Google PM,0,0,0,0,1,1,0,0,,,0
+204,Ios password manager,Apple Passwords,1,0,1,1,1,1,0,0,,,0
+205,Google Password Manager,Google PM,1,1,0,0,0,0,0,0,,,0
+206,Google Password Manager,Google PM,1,1,1,1,1,1,0,0,,,0
+207,iCloud Keychain,Apple Passwords,0,0,0,1,1,1,0,0,,,0
+208,Google password manager,Google PM,0,0,0,1,0,0,0,0,,,0
+209,Google chrome,Google PM,1,1,1,1,0,0,0,0,,,0
+209,Microsoft edge,Microsoft Edge PM,1,0,0,0,1,1,0,0,,,0
+209,Samsung pass,Samsung Pass,0,0,1,1,1,0,0,0,,,0
+209,Macos,Apple Passwords,0,0,1,0,1,0,0,0,,,0
+210,Passwords (Apple),Apple Passwords,1,0,1,1,0,1,0,0,,,0
+211,oogle password manager,Google PM,1,1,0,1,0,0,0,0,,,0
+211,Cloud keychain,Apple Passwords,1,1,0,1,0,0,0,0,,,0
+212,iCloud Keychain,Apple Passwords,1,0,1,1,1,1,0,0,,,0
+213,Google password manager,Google PM,1,1,1,1,1,0,0,0,,,0
+213,Samsung pass,Samsung Pass,1,1,1,1,1,1,0,0,,,0
+214,Google chrome,Google PM,1,0,0,1,1,0,0,0,,,0
+215,Bitwarden,Bitwarden,0,0,0,0,0,0,0,0,,,1
+215,KeepassXC,KeePassXC,0,0,0,0,0,0,0,0,,,1
+216,Google Chrome,Google PM,1,1,0,1,1,1,0,0,Google Authenticator,NoIdentifiableMethod,0
+216,Microsoft Edge,Microsoft Edge PM,1,0,0,1,1,0,0,0,,,0
+217,Google Chrome,Google PM,0,0,0,0,1,1,1,0,iCloud Keychain,NoIdentifiableMethod,0
+218,google password manager,Google PM,1,1,1,1,1,0,0,0,2FA authentication,NoIdentifiableMethod,0
+219,Google Password Manager,Google PM,0,0,0,0,0,0,0,0,,,1
+220,Google,Google PM,1,1,1,1,1,1,1,1,Chrome,NoIdentifiableMethod,0
+221,chrome,Google PM,1,0,1,0,1,1,0,0,,,0
+222,1Password,1Password,0,0,0,1,1,0,1,0,,,0
+223,Google Password Manager,Google PM,1,1,0,1,0,1,0,0,,,0
+224,Norton,Norton PM,1,0,0,1,0,0,0,0,,,0
+225,Google Passwords,Google PM,1,0,0,0,0,0,0,0,,,0
+225,IOS Apple Password Manager,Apple Passwords,0,0,0,1,0,0,0,0,,,0
+226,Google Chrome,Google PM,1,0,1,1,1,1,0,0,,,0
+227,Google password manager,Google PM,1,1,0,1,1,1,0,0,,,0
+228,chrome password manager,Google PM,1,0,1,1,1,1,0,0,,,0
+228,lastpass password manger,LastPass,1,0,1,0,1,0,0,0,,,0
+229,Bitwarden,Bitwarden,1,1,1,0,1,0,0,0,,,0
+230,Google Password Manager,Google PM,1,1,1,0,0,1,0,0,,,0
+231,Google,Google PM,1,1,0,1,1,0,0,0,,,0
+232,Google,Google PM,1,1,1,0,1,1,0,0,,,0
+232,Samsung Pass,Samsung Pass,1,1,1,1,1,1,0,0,,,0
+233,Google password,Google PM,1,1,1,1,1,1,1,0,Account file,NoIdentifiableMethod,0
+234,Bitwarden,Bitwarden,0,0,1,1,1,1,0,0,,,0
+235,Google Chrom,Google PM,0,0,0,0,1,1,0,0,,,0
+235,Edge,Microsoft Edge PM,0,0,0,0,1,1,0,0,,,0
+235,Brave,Brave PM,0,0,0,0,1,1,0,0,,,0
+236,1Password,1Password,1,0,1,1,1,0,1,0,,,0
+237,Google password,Google PM,1,1,1,1,1,1,1,1,,,0
+238,1password,1Password,1,1,1,1,1,1,0,0,,,0
+238,Bitwarden,Bitwarden,1,1,1,1,0,0,0,0,,,0
+239,google chrome,Google PM,1,1,1,0,1,0,1,0,,,0
+240,Google Password Manager,Google PM,0,1,0,0,0,1,0,0,,,0
+240,Firefox Password Manager,Firefox PM,0,0,0,0,0,0,0,0,An url or manually deleting all passwords in specific files,NoIdentifiableMethod,0
+241,Google Password Manager,Google PM,1,1,1,1,1,0,0,1,,,0
+242,1Password,1Password,1,1,1,0,1,0,0,0,,,0
+243,Google Chrome password manager,Google PM,1,1,0,1,1,0,0,0,,,0
+244,Google Password Manager,Google PM,1,1,1,1,1,1,0,0,,,0
+245,Google password manager,Google PM,0,0,1,1,1,0,0,0,,,0
+246,Google,Google PM,1,1,1,1,1,1,0,0,,,0
+247,Google,Google PM,1,1,0,0,0,0,0,0,,,0
+248,Chrome,Google PM,0,0,0,1,0,1,0,0,,,0
+249,google password manager,Google PM,1,0,1,0,1,0,1,0,,,0
+249,icloud keychain,Apple Passwords,0,1,0,0,0,0,1,1,other apple device,Dev,0
+250,1Password,1Password,0,0,0,1,1,0,0,0,,,0
+250,Google Password Manager,Google PM,0,1,1,0,0,0,0,0,,,0
+251,google,Google PM,1,1,1,1,1,1,0,0,,,0
+252,Laspass,LastPass,1,0,0,1,0,1,0,0,,,0
+252,Google,Google PM,0,1,1,1,0,1,0,0,,,0
+252,Samsung Pass,Samsung Pass,1,0,1,1,0,0,0,0,,,0
+253,Safari,Apple Passwords,0,0,0,1,1,1,0,0,,,0
+254,Microsoft Edge,Microsoft Edge PM,1,0,1,0,0,0,1,0,,,0
+254,iPhone,Apple Passwords,0,0,1,0,1,0,1,0,,,0
+255,Bitwarden,Bitwarden,1,0,0,0,1,0,0,0,,,0
+256,Keepass,KeePass,0,0,0,0,0,0,0,0,,,1
+257,Google Password Manager,Google PM,1,0,1,1,1,0,0,0,,,0
+257,iCloud Keychain,Apple Passwords,1,0,0,1,0,1,0,0,,,0
+258,Firefox password manager,Firefox PM,0,0,1,0,0,0,0,0,,,0
+259,Opera,Opera PM,1,0,1,0,1,1,0,0,,,0
+259,Chrome,Google PM,1,1,1,1,1,1,1,0,,,0
+259,iOS,Apple Passwords,1,1,1,1,1,1,1,1,,,0
+260,Google password manager,Google PM,1,1,1,1,0,0,0,0,,,0
+261,Google Chrome,Google PM,1,0,1,0,0,0,0,0,,,0
+261,Kaspersky password manager,Kaspersky PM,1,0,0,0,1,0,0,0,,,0
+262,1Password,1Password,0,0,0,0,0,1,1,1,Emergency Kit,EK,0
+263,iCloud Keychain,Apple Passwords,1,1,1,1,1,0,0,0,,,0
+264,1password,1Password,0,0,0,0,0,0,1,0,,,0
+265,Bitwarden,Bitwarden,1,1,1,0,1,0,1,0,,,0
+265,Windows,Microsoft Edge PM,0,0,1,1,1,0,0,1,,,0
+266,Google Chrome,Google PM,1,1,1,0,0,0,0,0,,,0
+266,Microsoft Edge,Microsoft Edge PM,1,1,1,0,0,0,0,0,,,0
+266,Icloud,Apple Passwords,1,1,1,1,0,0,0,0,,,0
+267,icloud,Apple Passwords,0,0,1,1,0,1,0,0,,,0
+267,bitwarden,Bitwarden,0,0,1,1,1,1,0,0,,,0
+267,google chrome,Google PM,0,1,1,0,0,1,0,0,,,0
+268,Brave,Brave PM,0,0,0,0,0,0,0,0,,,1
+268,Chrome,Google PM,0,0,0,0,0,0,0,0,,,1
+268,Edge,Microsoft Edge PM,0,0,0,0,0,0,0,0,,,1
+269,Bitwarden,Bitwarden,0,0,0,0,1,1,1,0,,,0
+270,google,Google PM,0,0,1,0,0,1,0,0,,,0
+271,Google password manager,Google PM,1,1,1,1,1,1,0,0,,,0
+272,Google password manager,Google PM,1,1,0,1,1,1,0,0,two factor authentication,NoIdentifiableMethod,0
+273,Google Chrome,Google PM,1,1,1,0,1,1,0,1,,,0
+273,Microsoft Edge,Microsoft Edge PM,1,1,0,0,1,1,0,0,,,0
+273,Brave,Brave PM,0,1,1,0,1,1,0,0,,,0
+274,Google chrome,Google PM,0,0,0,1,0,0,0,0,,,0
+274,Mozila firefox,Firefox PM,0,0,0,0,0,0,0,0,,,1
+274,Password vault phone app,Password Vault,0,0,0,0,0,0,1,0,,,0
+275,Google Password Manager,Google PM,1,1,0,1,1,1,0,0,,,0
+276,Samsung Pass,Samsung Pass,1,1,0,1,1,0,0,0,Samsung account sign in.,NoIdentifiableMethod,0
+277,Google password,Google PM,1,1,1,0,1,1,0,0,,,0
+278,Last Pass,LastPass,0,0,1,0,1,0,0,0,,,0
+279,Edge,Microsoft Edge PM,1,0,0,0,0,1,0,0,,,0
+280,Bitwarden,Bitwarden,0,0,0,1,1,0,1,0,master password hint,Hint,0
+281,Google password manager,Google PM,1,1,1,0,0,0,0,0,,,0
+281,Samsung pass,Samsung Pass,1,1,1,1,0,0,0,0,,,0
+282,Edge,Microsoft Edge PM,0,0,0,0,0,0,0,0,,,1
+283,Google Chrome,Google PM,1,0,0,0,0,0,0,0,,,0
+284,Google Password Manager,Google PM,1,0,0,1,1,1,0,0,,,0
+284,Microsoft Edge,Microsoft Edge PM,1,1,0,1,1,1,0,0,,,0
+285,edge,Microsoft Edge PM,1,1,1,0,1,1,0,0,,,0
+285,firefox,Firefox PM,1,0,0,0,1,0,0,0,,,0
+285,google,Google PM,1,1,1,0,1,1,0,0,,,0
+286,google password manager,Google PM,1,1,0,1,0,0,0,0,,,0
+287,iCloud Keychain,Apple Passwords,1,0,1,1,1,0,0,0,,,0
+288,Google,Google PM,1,1,0,0,0,0,0,0,,,0
+289,google password manager,Google PM,1,0,0,1,0,0,0,0,,,0
+289,iCloud keychain,Apple Passwords,1,0,0,0,1,0,0,0,,,0
+290,Google Password Manager,Google PM,0,0,0,0,0,0,0,0,,,1
+291,LastPass,LastPass,1,1,1,1,1,1,0,0,Authenticator,NoIdentifiableMethod,0
+292,Samsung Pass,Samsung Pass,1,1,1,0,0,1,1,0,another linked device,Dev,0
+293,Google,Google PM,1,0,0,0,1,0,0,0,,,0
+293,iPhone,Apple Passwords,1,0,0,0,0,0,0,0,,,0
+294,Proton Pass,Proton Pass,0,0,0,0,1,0,0,0,,,0
+295,Lastpass,LastPass,1,0,0,0,1,0,1,1,,,0
+296,firefox,Firefox PM,0,0,0,0,0,0,0,0,,,1
+296,chrome,Google PM,0,0,0,0,0,0,0,0,,,1
+296,keepass,KeePass,0,0,0,0,0,0,0,0,,,1
+297,Google,Google PM,1,1,1,1,1,1,1,1,,,0
+298,Google Chrome,Google PM,1,0,1,0,1,1,0,1,,,0
+299,Proton Pass,Proton Pass,1,0,0,0,0,0,0,0,,,0
+300,Lastpass,LastPass,1,1,1,0,1,0,0,0,,,0
+301,Google,Google PM,1,1,1,1,1,0,0,0,,,0
+302,chrome,Google PM,1,1,1,1,1,1,0,1,,,0
+303,Google,Google PM,1,1,1,1,1,1,1,1,,,0
+304,Google Chrome,Google PM,1,1,1,1,1,1,1,1,,,0
+305,Google chrome,Google PM,1,1,1,1,1,1,1,1,,,0
+306,Chrome Password Manager,Google PM,0,0,0,0,0,1,0,0,,,0
+307,iCloud Keychain,Apple Passwords,0,0,1,0,0,0,0,0,,,0
+308,iCloud Keychain,Apple Passwords,1,1,0,0,0,0,0,0,,,0
+309,LastPass,LastPass,1,1,1,1,1,1,1,1,,,0
+310,Google Chrome,Google PM,0,0,0,0,0,0,0,0,,,0
+311,Brave password manager,Brave PM,1,1,1,1,1,0,0,1,,,0
+311,Samsung pass,Samsung Pass,1,1,1,1,1,0,0,0,,,0
+312,Google chrome,Google PM,1,1,1,1,1,1,1,1,,,0
+312,iCloud pass key,Apple Passwords,1,1,1,1,1,1,1,1,,,0
+313,1Password,1Password,1,1,0,1,1,0,1,0,,,0
+314,Chrome password manager,Google PM,1,1,0,1,0,0,0,0,,,0
+315,Google Chrome,Google PM,1,0,0,0,0,0,0,0,,,0
+316,Google Chrome,Google PM,1,0,1,0,1,0,0,0,,,0
+317,Icloud Keychain,Apple Passwords,1,1,1,1,1,1,1,1,,,0
+317,Chrome,Google PM,1,1,1,1,1,1,1,1,,,0
+318,Google password manager,Google PM,1,0,0,1,1,1,0,0,,,0
+319,google,Google PM,1,1,1,1,1,1,1,1,,,0
+320,Google Chrome,Google PM,1,1,1,1,1,1,1,1,,,0
+320,Samsung pass,Samsung Pass,1,1,1,1,1,1,1,1,,,0
+321,Google Chrome,Google PM,1,0,1,1,1,1,0,0,,,0
+322,chrome pass manger,Google PM,1,1,1,1,1,1,1,1,,,0
+322,lastpass,LastPass,1,1,0,1,0,0,0,0,,,0
+323,iCloud Keychain,Apple Passwords,1,0,1,0,0,0,0,0,,,0
+324,Chrome password manager,Google PM,1,1,1,1,1,1,1,1,,,0
+325,google chrome,Google PM,1,1,0,0,1,0,0,0,,,0
+326,1password,1Password,1,1,1,1,1,1,1,1,,,0
+327,Chrome Password Manager,Google PM,1,1,1,1,1,1,1,1,,,0
+328,ICloud,Apple Passwords,1,1,1,1,1,1,1,1,,,0
+329,Google Chrome,Google PM,1,1,0,0,1,0,0,0,,,0
+330,Google Chrome Password Manager.,Google PM,1,1,1,1,1,1,1,1,,,0
+331,google password manager,Google PM,1,1,1,1,1,1,1,1,,,0
+331,firefox password manager,Firefox PM,1,1,1,1,1,1,1,1,,,0
+332,Chrome Password Manager,Google PM,1,1,1,1,1,1,1,1,,,0
+333,Proton Pass,Proton Pass,0,0,0,0,1,0,0,0,,,0
+334,Dashlane,Dashlane,1,1,1,1,1,1,1,1,,,0
+335,Google Chrome Password,Google PM,1,1,1,0,0,0,0,0,,,0
+335,iCloud Keychain,Apple Passwords,0,1,0,0,0,0,0,0,,,0

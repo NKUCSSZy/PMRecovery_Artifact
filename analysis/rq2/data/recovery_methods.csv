@@ -1,0 +1,23 @@
+PM_name,EM,SMS,SecQ,Bio,RC,PKey,Assist,RB,Dev,EA,Hint,EK,PA
+Google PM,V-O-S,V-O-S,x,V-O-S,x,V-O-S,V-S,x,V-S,V-O-S,x,x,V
+Microsoft Edge PM,V-O-S,V-O-S,x,V-O-S,V-O-S,V-O-S,V-S,x,V-S,x,x,x,V
+Firefox PM,V-S,x,x,x,V-O-A,O-A,x,x,V-S,x,x,x,x
+Brave PM,x,x,x,x,x,x,x,x,V-O-S,x,x,x,x
+Opera PM,V-O-S,x,x,x,x,x,x,x,V-O-S,x,x,x,x
+DuckDuckGo PM,x,x,x,A,V-O-S,x,x,x,V-O-S,x,x,x,x
+Apple Passwords,A,A,x,A,V-O-A,O-A,x,x,V-S,V-O-A,x,x,x
+Samsung Pass,V-O-S,V-O-S,V-O-S,x,x,x,x,x,V-S,x,x,x,V
+Bitwarden,x,x,x,O-A,x,V-O-A,V-A,x,V-O-S,V-O-A,V-O-A,x,x
+1Password,x,x,x,O-A,V-O-A,x,V-A,x,V-O-S,x,x,V,x
+LastPass,V-O-S,V-O-S,x,V-O-S,V-O-A,O-A,V-A,V-S,V-O-S,V-O-A,V-O-A,x,x
+Proton Pass,V-O-S,V-O-S,x,O-A,V-A,x,V-A,x,V-O-S,V-O-A,x,x,x
+NordPass,x,x,x,V-O-S,V-A,x,V-A,x,x,V-O-A,x,x,x
+KeePass,x,x,x,x,x,x,x,x,x,x,x,x,x
+KeePassXC,x,x,x,x,x,x,x,x,x,x,x,x,x
+Dashlane,x,x,x,V-O-S,V-O-A,x,V-A,x,x,x,x,x,x
+Keeper,x,x,x,V-O-S,V-O-A,V-O-A,V-A,x,x,V-O-A,x,x,x
+Kaspersky PM,O-A,x,x,V-O-S,x,x,x,V-O-S,x,x,x,x,x
+KWallet,x,x,x,x,x,x,x,x,x,x,x,x,x
+Norton PM,x,x,x,V-O-S,V-O-A,x,x,x,x,x,x,x,x
+Password Vault,x,x,x,O-A,x,x,x,x,x,x,x,x,x
+Zoho Vault,O-A,x,x,x,x,x,V-A,x,x,x,x,x,x

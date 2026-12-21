@@ -1,0 +1,32 @@
+variable,category,count
+Age,18-24,80
+Age,25-34,159
+Age,35-44,71
+Age,45-54,19
+Age,55-64,6
+Age,65-74,0
+Age,75 or older,0
+Gender,Woman,155
+Gender,Man,177
+Gender,Non-binary,2
+Gender,Prefer not to say,1
+Gender,Prefer to self-describe,0
+Education,Secondary education (e.g. GED/GCSE),14
+Education,High school diploma/A-levels,50
+Education,Technical/community college,28
+Education,Undergraduate degree (BA/BSc/other),154
+Education,Graduate degree (MA/MSc/MPhil/other),81
+Education,Doctorate degree (PhD/other),5
+Education,Other,2
+Education,Prefer not to say,1
+IT_Proficiency,Novice,32
+IT_Proficiency,Intermediate,185
+IT_Proficiency,Advanced,84
+IT_Proficiency,Expert,33
+IT_Proficiency,Prefer not to say,1
+Continent,Africa,77
+Continent,Asia,35
+Continent,Europe,68
+Continent,North America,126
+Continent,Oceania,12
+Continent,South America,17
